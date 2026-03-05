@@ -27,3 +27,9 @@ amostra_sistematica = df.iloc[::intervalo, :]
 amostra_sistematica.head()
 
 # Precisaria da tabela
+
+# Amostragem Estratificada
+from  sklearn.model_selection import train_test_split
+
+amostra_estratificada, _ = train_test_split(df, test_size= 0.5, stratify=df["Região"])
+amostra_estratificada.head()
